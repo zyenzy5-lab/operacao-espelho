@@ -34,16 +34,65 @@ h1,h2,h3,.eyebrow,.stamp{font-family:Cinzel,serif;text-transform:uppercase;lette
 <section class="section"><div class="kicker">03 // Classificação de risco</div><h2>Nem todas as anomalias são iguais.</h2><div class="copy"><p>Algumas criaturas parecem agir de forma descontrolada e instável. Outras demonstram comportamento calculado, controle e intenção. A agência observa, registra e tenta compreender cada manifestação — mas nem sempre consegue prever o que acontecerá depois.</p><p>A A.R.Q.U.E.A. não se declara inimiga de ninguém. Pessoas podem colaborar, ignorar sua existência, desconfiar de seus métodos ou entrar em conflito com ela. Cada escolha pode alterar o destino de quem vive próximo ao inexplicável.</p></div></section>
 <section class="section"><div class="kicker">04 // Vila Esperança • 1970</div><h2>Uma vila sob vigilância.</h2><div class="copy"><p>Em 1970, existe uma vila chamada <strong>Vila Esperança</strong>. Governada por um homem rigoroso e protetor, ela tenta manter seus moradores seguros. Durante o dia, a rotina parece seguir normalmente. À noite, porém, a vila revela perigos que poucos conseguem explicar.</p><p>Os padres abençoam as famílias e protegem a igreja, mas nem mesmo eles conseguem impedir todos os desaparecimentos. Alguns desaparecem principalmente durante a noite — sem deixar um único grito, sem testemunhas, sem explicação.</p><p>E as anomalias continuam observando. Principalmente quando escurece.</p></div>
 <div class="dossier"><div class="kicker">Anexo 04-A • Relatório local</div><h3>VILA ESPERANÇA — OBSERVAÇÃO NOTURNA</h3><p>O governador mantém uma postura inflexível diante dos incidentes. Sua prioridade declarada é proteger a população. Ainda assim, existem lacunas em seus registros e decisões que não foram justificadas.</p><p>Há informações que não constam nos relatórios oficiais. <span class="redacted">IDENTIDADE / OBJETIVO / PROCEDIMENTO</span></p><p>Recomendação: manter observação discreta. Não confrontar sem autorização.</p><div class="stamp">CLASSIFICAÇÃO: CONFIDENCIAL</div></div></section>
-<section class="section" id="terminal"><div class="kicker">05 // Terminal de investigação</div><h2>O arquivo ainda não terminou.</h2><div class="copy"><p>Alguns documentos foram separados do registro principal. Acesso liberado apenas por meio das chaves encontradas nos próprios arquivos.</p></div>
-<div class="dossier"><div class="steps"><i class="done"></i><i></i><i></i><i></i></div>
-<div class="step active" data-key="DUALIDADE"><div class="kicker">Fragmento 01 / Jornal local</div><h3>Uma testemunha, dois lugares.</h3><p>Moradores afirmam ter visto o governador em dois pontos diferentes da vila. Os horários registrados parecem coincidir. A administração classificou os relatos como confusão coletiva.</p><p><em>Chave do próximo documento:</em> a condição de existir em duas formas.</p></div>
-<div class="step" data-key="GORES"><div class="kicker">Fragmento 02 / Código numérico</div><h3>7 — 15 — 18 — 5 — 19</h3><p>Substitua cada número pela posição correspondente no alfabeto.</p><p><em>Chave do próximo documento:</em> a palavra decifrada.</p></div>
-<div class="step" data-key="ESPELHO"><div class="kicker">Fragmento 03 / Memorando interno</div><h3>Protocolo de infiltração.</h3><p>O indivíduo investigado não apresenta a origem anômala atribuída a ele. Há indícios de que a identidade pública foi construída para permitir aproximação e observação de entidades.</p><p><em>Chave do próximo documento:</em> aquilo que devolve uma imagem.</p></div>
-<div class="step" data-key="FIM"><div class="kicker">Fragmento 04 / Verdade oculta</div><h3>O governador não é uma anomalia.</h3><p>Ele é humano. A aparência e o comportamento anômalos fazem parte de uma identidade assumida para se infiltrar entre as criaturas, observar seus padrões e reunir informações que a A.R.Q.U.E.A. jamais conseguiria obter por meios convencionais.</p><p>Seu objetivo é proteger Vila Esperança — mas também estudar aquilo que a ameaça por dentro. Nem todas as anomalias foram enganadas. Uma delas já sabe quem ele realmente é.</p><p><strong>O perigo não é apenas ser descoberto. É descobrir que alguém já está esperando por ele.</strong></p></div>
-<label for="key" class="kicker">INSIRA A CHAVE ENCONTRADA</label><div class="arg"><input id="key" autocomplete="off" placeholder="Digite a chave..." aria-label="Chave do arquivo"><button id="unlock">DESBLOQUEAR</button></div><div class="feedback" id="feedback" aria-live="polite"></div></div>
-</section></main><footer class="footer">A.R.Q.U.E.A. • ARQUIVO DE ACESSO RESTRITO • VILA ESPERANÇA, 1970</footer>
+<section class="section" id="terminal">
+<style>
+.cluefile{margin:42px 0 0;border-top:1px solid #8c3037;border-bottom:1px solid #8c3037;padding:30px 0}
+.clue{padding:25px 0 28px;border-bottom:1px dashed #643036;max-width:850px}
+.clue:last-of-type{border-bottom:0}
+.clue-no{font:11px Oswald;letter-spacing:.22em;color:#e34a52}
+.clue h3{font:25px Oswald;text-transform:uppercase;letter-spacing:.04em;color:#ead6ca;margin:10px 0}
+.clue p{font-size:19px;line-height:1.65;color:#c7afa4;max-width:800px}
+.keyhint{color:#ff5961;text-decoration:underline;text-decoration-color:#9e202a;text-decoration-thickness:2px;text-underline-offset:4px;font-weight:600}
+.keybox{margin-top:28px;padding:22px 0;border-top:1px solid #743039}
+.keybox label{display:block;font:11px Oswald;letter-spacing:.2em;color:#e45a61;margin-bottom:12px}
+.keyrow{display:flex;gap:0;max-width:670px}
+.keyrow input{flex:1;min-width:0;background:#0c0808;border:1px solid #743039;border-right:0;color:#f0ddd2;padding:17px 18px;font:15px 'Special Elite';outline:none}
+.keyrow button{border:1px solid #b22c36;background:#861722;color:#fff0e9;padding:0 23px;font:12px Oswald;letter-spacing:.14em;cursor:pointer}
+.keyrow button:hover{background:#bd202d}
+.status{min-height:28px;padding-top:12px;font:12px 'Special Elite';color:#e15b62;letter-spacing:.05em}
+.reveal{display:none;margin-top:30px;padding:28px 0;border-top:2px solid #c12a34}
+.reveal.show{display:block}
+.reveal h3{font:clamp(28px,4vw,43px) Oswald;text-transform:uppercase;color:#f0d8cc;margin:10px 0 16px}
+.reveal p{font-size:20px;line-height:1.7;color:#d2b9ad;max-width:820px}
+.key-progress{font:10px 'Special Elite';color:#a87972;letter-spacing:.14em;margin-top:18px}
+@media(max-width:650px){.keyrow{flex-direction:column;gap:8px}.keyrow input{border-right:1px solid #743039}.keyrow button{padding:15px}}
+</style>
+<div class="section-head"><span class="num">04 /</span><h2>O que a máscara esconde.</h2></div>
+<div class="bodycopy"><p>O arquivo oficial de Vila Esperança possui trechos contraditórios. A administração chama a figura de manto negro de criatura, mas os relatos de moradores e as anotações recolhidas pela agência contam outra história. Leia os registros com atenção. As palavras destacadas são parte da investigação.</p></div>
+<div class="cluefile">
+<div class="clue"><div class="clue-no">REGISTRO A — DEPOIMENTO DE MORADOR</div><h3>A criatura de cabeça de bode</h3>
+<p>“Eu vi a coisa perto do moinho. Usava um manto preto, roupa escura e uma cabeça de bode. Ninguém sabe de onde veio. O povo diz que é uma anomalia, mas nunca a vi atacar alguém da vila. Ela aparece, observa as outras criaturas e desaparece antes do amanhecer.”</p>
+<p>Na margem do depoimento, um agente escreveu: <span class="keyhint">MÁSCARA</span> não é prova de natureza. É apenas aquilo que alguém escolheu mostrar.</p>
+</div>
+<div class="clue"><div class="clue-no">REGISTRO B — EXAME RECOLHIDO</div><h3>O que foi encontrado no tecido</h3>
+<p>Um pedaço do manto foi recolhido após uma perseguição na estrada velha. No forro havia fibras comuns, poeira da vila e uma pequena mancha escura. O exame não encontrou qualquer resíduo anômalo. No relatório, o médico anotou que a figura apresentava sinais de vida que nenhuma criatura catalogada deveria possuir: temperatura corporal, respiração e um <span class="keyhint">PULSO</span> regular.</p>
+<p>Nota do investigador: não confundir aparência assustadora com origem sobrenatural. A evidência aponta para um corpo vivo.</p>
+</div>
+<div class="clue"><div class="clue-no">REGISTRO C — MEMORANDO A.R.Q.U.E.A.</div><h3>Uma presença entre as entidades</h3>
+<p>As anomalias da região não parecem reconhecer a figura como ameaça. Algumas permitem sua aproximação. Outras mudam de comportamento quando ela está presente. Isso sugere que o indivíduo construiu uma identidade para circular entre elas sem levantar suspeitas.</p>
+<p>O memorando termina com uma frase sublinhada: “A criatura não nasceu criatura. O indivíduo é <span class="keyhint">HUMANO</span> e está infiltrado.”</p>
+</div>
+<div class="keybox">
+<label for="key">INSIRA A PALAVRA-CHAVE ENCONTRADA NOS REGISTROS</label>
+<div class="keyrow"><input id="key" autocomplete="off" placeholder="Palavra-chave..." aria-label="Palavra-chave da investigação"><button id="unlock">CONFERIR ↗</button></div>
+<div class="status" id="feedback" aria-live="polite"></div>
+<div class="key-progress" id="progress">ETAPA 01 DE 03 — IDENTIFICAÇÃO DO DISFARCE</div>
+</div>
+<div class="reveal" id="reveal">
+<div class="clue-no">RELATÓRIO FINAL — ACESSO LIBERADO</div>
+<h3>O governador não é uma anomalia.</h3>
+<p>A figura de manto negro e máscara de bode é um homem. Ele assumiu a aparência de uma anomalia para se infiltrar entre as entidades que rondam Vila Esperança.</p>
+<p>Seu objetivo é observar as criaturas de perto, compreender seus comportamentos e reunir informações que possam proteger os moradores. A máscara não revela o que ele é — esconde quem ele é.</p>
+<p>Mas há uma falha no disfarce: uma das anomalias já descobriu a verdade.</p>
+<p><strong>O governador está entre elas. E agora, uma delas sabe que ele é humano.</strong></p>
+</div>
+</div>
+</section>
+</main><footer class="footer">A.R.Q.U.E.A. • ARQUIVO DE ACESSO RESTRITO • VILA ESPERANÇA, 1970</footer>
 <script>
-let current=0;const steps=[...document.querySelectorAll('.step')],bars=[...document.querySelectorAll('.steps i')],input=document.getElementById('key'),feedback=document.getElementById('feedback');
-function unlock(){const value=input.value.trim().toUpperCase();if(value===steps[current].dataset.key){if(current===3){feedback.textContent='ARQUIVO COMPLETO. A VERDADE FOI REGISTRADA.';return}steps[current].classList.remove('active');current++;steps[current].classList.add('active');bars.forEach((b,i)=>b.classList.toggle('done',i<=current));input.value='';feedback.textContent='Acesso concedido. Novo fragmento recuperado.';}else{feedback.textContent='Chave incorreta. Verifique as pistas nos documentos.';}}
-document.getElementById('unlock').addEventListener('click',unlock);input.addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+const answers=["MÁSCARA","PULSO","HUMANO"];let stage=0;
+const input=document.getElementById("key"),feedback=document.getElementById("feedback"),progress=document.getElementById("progress"),reveal=document.getElementById("reveal");
+function checkKey(){const value=input.value.trim().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toUpperCase();const expected=answers[stage].normalize("NFD").replace(/[\\u0300-\\u036f]/g,"");
+if(value===expected){stage++;input.value="";if(stage===3){feedback.textContent="TRÊS REGISTROS CONFIRMADOS. RELATÓRIO FINAL DESBLOQUEADO.";progress.textContent="INVESTIGAÇÃO CONCLUÍDA — 03 DE 03";input.disabled=true;document.getElementById("unlock").disabled=true;reveal.classList.add("show");reveal.scrollIntoView({behavior:"smooth",block:"center"});}else{feedback.textContent="EVIDÊNCIA CONFIRMADA. O PRÓXIMO REGISTRO FOI VALIDADO.";progress.textContent="ETAPA 0"+(stage+1)+" DE 03 — "+(stage===1?"EXAME DA FIGURA":"IDENTIDADE DO INDIVÍDUO");}}else{feedback.textContent="PALAVRA INCORRETA. RELEIA OS REGISTROS E AS ANOTAÇÕES EM VERMELHO.";}}
+document.getElementById("unlock").addEventListener("click",checkKey);input.addEventListener("keydown",e=>{if(e.key==="Enter")checkKey();});
 </script></body></html>
